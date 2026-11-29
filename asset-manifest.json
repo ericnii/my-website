@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/static/css/main.e0173b41.css",
-    "main.js": "/static/js/main.8992b1e7.js",
+    "main.js": "/static/js/main.ba7ed02a.js",
     "static/media/UTMRobotics.png": "/static/media/UTMRobotics.ac2d221338ddc8ec9165.png",
     "static/media/website.png": "/static/media/website.0f7be8cc55d8a7b3b4c9.png",
+    "static/media/sportsdeck.png": "/static/media/sportsdeck.ffd901f84706f5c6a2c2.png",
     "static/media/healense.png": "/static/media/healense.96aa5f0d0b450c152156.png",
     "static/media/codesus.png": "/static/media/codesus.675660a2e9b9117202fb.png",
     "static/media/DSC05286.JPG": "/static/media/DSC05286.273fcbef0c9bf9058c85.JPG",
     "static/media/about_me.png": "/static/media/about_me.4179cab67be81b144dee.png",
-    "static/media/coversume.png": "/static/media/coversume.8afa754cd833c4fec018.png",
+    "static/media/coversume.png": "/static/media/coversume.90cb2bb558218b49abdf.png",
     "static/media/audify.png": "/static/media/audify.fafa9c21f62dad1f5bf8.png",
-    "static/media/sportsdeck.png": "/static/media/sportsdeck.149cee80125b5bf40cd0.png",
     "static/media/tictactoe.png": "/static/media/tictactoe.2f199f77263e40059389.png",
     "static/media/website-preview.png": "/static/media/website-preview.8e27dee5b48432c26ea9.png",
     "static/media/codesus-preview.png": "/static/media/codesus-preview.ade84de0797077e4b4bb.png",
@@ -22,10 +22,10 @@
     "static/media/healens-preview.png": "/static/media/healens-preview.531be4d4cb7321810ddc.png",
     "index.html": "/index.html",
     "main.e0173b41.css.map": "/static/css/main.e0173b41.css.map",
-    "main.8992b1e7.js.map": "/static/js/main.8992b1e7.js.map"
+    "main.ba7ed02a.js.map": "/static/js/main.ba7ed02a.js.map"
   },
   "entrypoints": [
     "static/css/main.e0173b41.css",
-    "static/js/main.8992b1e7.js"
+    "static/js/main.ba7ed02a.js"
   ]
 }
