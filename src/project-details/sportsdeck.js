@@ -58,7 +58,7 @@ const SportsDeck = () => {
 
           <div style={{ marginTop: '30px', textAlign: 'center' }}>
             <a
-              href="https://sportsdeck-ruddy.vercel.app/"
+              href="https://sports-deck-page.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="project-link"

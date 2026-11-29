@@ -61,7 +61,7 @@ const Coversume = () => {
 
           <div style={{ marginTop: '30px', textAlign: 'center' }}>
             <a
-              href="https://coversume-frontend.onrender.com/#/"
+              href="https://coversume-frontend.onrender.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="project-link"
